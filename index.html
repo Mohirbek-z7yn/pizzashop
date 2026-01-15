@@ -4,13 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>pizzashop</title>
     <link rel="stylesheet" href="./css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="./js/main.js"></script>
 </head>
 
 <body>
@@ -23,6 +27,9 @@
                     </a>
                 </div>
                 <div class="header_inner_center">
+                    <div class="burger">
+                        <div class="i fa-fa=burger"></div>
+                    </div>
                     <ul class="header_inner_center_list">
                         <li class="header_inner_center_list_item">
                             <a class="header_inner_center_list_item_link" href="#">
@@ -125,18 +132,19 @@
                 <div class="menu_inner_center">
                     <ul class="menu_inner_center_list">
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
                             <p class="menu_inner_center_list_item_text menu_text">
-                                Filling: onion, potato, tomato,<br> mushrooms, cheese, olives, meat...
+                                Filling: onion, potato, tomato, <br>mushrooms, cheese, olives, meat...
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
@@ -158,22 +166,22 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
                                         class="price_span_2">+</span>
                                 </p>
                             </div>
-
-                            <!-- <a class="menu_inner_bottom_list_item_link menu_center_link" href="#">
+                            <a class="menu_inner_bottom_list_item_link menu_center_link" href="#">
                                 Order Now
-                            </a> -->
+                            </a>
                         </li>
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
@@ -182,21 +190,22 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
                                         class="price_span_2">+</span>
                                 </p>
                             </div>
-                            <!-- <a class="menu_inner_bottom_list_item_link menu_center_link" href="#">
+                            <a class="menu_inner_bottom_list_item_link menu_center_link" href="#">
                                 Order Now
-                            </a> -->
+                            </a>
                         </li>
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
@@ -205,9 +214,9 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
@@ -222,10 +231,11 @@
                 </div>
                 <img class="menu_inner_img" src="./images/menu .png" width="1248px" height="286px"
                     alt="most popular pizza">
-                <div class="menu_inner_bottom">
+                <div class="menu_inner_center">
                     <ul class="menu_inner_center_list">
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
@@ -234,9 +244,9 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
@@ -248,7 +258,8 @@
                             </a>
                         </li>
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
@@ -257,9 +268,9 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
@@ -271,7 +282,8 @@
                             </a>
                         </li>
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
@@ -280,9 +292,9 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
@@ -294,7 +306,8 @@
                             </a>
                         </li>
                         <li class="menu_inner_center_list_item">
-                            <img src="images/italian.svg" width="300px" height="300px" alt="italian">
+                            <img class="menu_inner_center_list_item_imgg" src="images/italian.svg" width="300px"
+                                height="300px" alt="italian">
                             <h3 class="menu_inner_center_list_item_title menu_title">
                                 Italian
                             </h3>
@@ -303,9 +316,9 @@
                             </p>
                             <img class="menu_inner_center_list_item_img menu_numbers" src="./images/Group 39.svg"
                                 alt="numbers">
-                            <!-- <a class="menu_inner_center_a" href="#">
+                            <a class="menu_inner_center_a" href="#">
                                 + Ingridients
-                            </a> -->
+                            </a>
                             <div class="price">
                                 <h2 class="price_title">8,35$</h2>
                                 <p class="price_text"><span class="price_span_1">-</span> 1 <span
@@ -321,6 +334,227 @@
             </div>
         </div>
     </section>
+    <section class="events">
+        <div class="container">
+            <div class="events_inner">
+                <ul class="events_inner_list">
+                    <li class="events_inner_list_item">
+                        <img class="events_inner_list_item_img" src="./images/events.svg" alt="events">
+                        <div class="events_inner_box">
+                            <h2 class="events_inner_box_title">
+                                HOW WE COOKING
+                            </h2>
+                            <a class="events_inner_box_links" href="#">
+                                More
+                            </a>
+                        </div>
+                    </li>
+                    <li class="events_inner_list_item">
+                        <img class="events_inner_list_item_img" src="./images/events2.svg" alt="events">
+                        <div class="events_inner_box">
+                            <h2 class="events_inner_box_title">
+                                OUR BLOG
+                            </h2>
+                            <a class="events_inner_box_links" href="#">
+                                More
+                            </a>
+                        </div>
+                    </li>
+                    <li class="events_inner_list_item_3">
+                        <h2 class="events_inner_list_item_3_title">
+                            Events
+                        </h2>
+                        <p class="events_inner_list_item_3_text">
+                            There are regular events in our pizzeria that will allow you to eat delicious food for a
+                            lower price!
+                        </p>
+                    </li>
+                </ul>
+                <ul class="list">
+                    <li class="list_utem">
+                        <img src="./images/events3.svg" alt="events">
+                        <h2 class="list_item">
+                            TWO PIZZA FOR 1 PRICE
+                        </h2>
+                        <a class="events_inner_list_item_links" href="#">
+                            More
+                        </a>
+                    </li>
+                    <li class="list_utem">
+                        <img src="./images/events4.svg" alt="events">
+                        <h2 class="list_item">
+                            KITCHEN TOUR
+                        </h2>
+                        <a class="events_inner_list_item_links" href="#">
+                            More
+                        </a>
+                    </li>
+                </ul>
+                <ul class="events_list">
+                    <li class="events_list_item">
+                        <img src="./images/events5.svg" alt="events">
+                        <h2 class="events_list_item_title">
+                            FREE COFFEE FOR 3 PIZZA
+                        </h2>
+                        <a class="events_inner_list_item_links" href="#">
+                            More
+                        </a>
+                    </li>
+                    <li class="events_list_item">
+                        <img src="./images/events6.svg" alt="events">
+                        <h2 class="events_list_item_title">
+                            OUR INSTAGRAM
+                        </h2>
+                        <a class="events_inner_list_item_links" href="#">
+                            More
+                        </a>
+                    </li>
+                    <li class="events_list_item">
+                        <img src="./images/events7.svg" alt="events">
+                        <h2 class="events_list_item_title">
+                            WHERE ARE YOU CHOOSE US?
+                        </h2>
+                        <a class="events_inner_list_item_links" href="#">
+                            More
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="about">
+        <div class="container">
+            <div class="about_inner">
+                <div class="about_inner_left">
+                    <h2 class="about_inner_left_title">
+                        About us
+                    </h2>
+                    <p class="about_inner_left_text">
+                        In just a couple of years, we have opened 6 outlets in different cities: Kazan, Chelyabinsk,
+                        Ufa, Samara, Izhevsk, and in the future we plan to develop the network in other major cities of
+                        Russia.
+                    </p>
+                    <img src="./images/pizza-about.png" width="492px" height="189px" alt="pizza-about">
+                    <p class="about_inner_left_text_2">
+                        The kitchen of each point is at least: 400-500 sq. m. meters, hundreds of employees, smoothly
+                        performing work in order to receive / prepare / form / deliver customer orders on time.
+                    </p>
+                </div>
+                <div class="about_inner_right">
+                    <img src="./images/pizza.png" alt="pizza">
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_inner">
+                <div>
+                    <a href="#" class="footer_logo_text">
+                        <img src="./images/pizzashop.svg" width="142px" height="33px" alt="pizzashop-logo">
+                    </a>
+                </div>
+                <ul class="footer_list">
+                    <li class="footer_list_title">Home</li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            To Order
+
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            About us
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Events
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Menu
+                        </a>
+                    </li>
+                </ul>
+                <ul class="footer_list">
+                    <li class="footer_list_title">Events</li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            3 Pizza 1 Free Coffee
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            2 Pizza for 1 Price
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Kitchen Tour
+                        </a>
+                    </li>
+                </ul>
+
+                <ul class="footer_list">
+                    <li class="footer_list_title">Menu</li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Show All
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Sea products
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Vegan
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Meat
+                        </a>
+                    </li>
+                </ul>
+
+                <ul class="footer_list">
+                    <li class="footer_list_title">About Us</li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Our History
+                        </a>
+                    </li>
+                    <li class="footer_list_item">
+                        <a href="#">
+                            Why We?
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- CONTACT & SOCIAL -->
+                <div class="footer_contact">
+                    <a href="tel:+79373335533" class="footer_phone">+7 (937) 333-55-33</a>
+                    <div class="footer_social">
+                        <a href="#" class="footer_social_link">
+                            <img src="./images/instagram.svg" alt="instagram-link">
+                        </a>
+                        <a href="#" class="footer_social_link">
+                            <img src="./images/twitter.svg" alt="twitter-link">
+                        </a>
+                        <a href="#" class="footer_social_link">
+                            <img src="./images/facebook.svg" alt="facebook-link">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
 </body>
 
 </html>
